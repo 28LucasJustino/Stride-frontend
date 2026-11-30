@@ -9,7 +9,7 @@ import { CheckoutRequest, OrderResponse, DashboardStats } from '../models/order.
   providedIn: 'root'
 })
 export class ApiService {
-  private baseUrl = 'http://localhost:8080/api/v1';
+  private baseUrl = 'http://localhost:8085/api/v1';
 
   constructor(private http: HttpClient) {}
 
